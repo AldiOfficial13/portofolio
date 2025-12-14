@@ -1,0 +1,844 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>aldi hosting | Professional Portfolio</title>
+    <meta name="description" content="Professional portfolio showcasing skills, projects, and experience">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: "#3B82F6",
+                        secondary: "#1E40AF",
+                        accent: "#10B981",
+                        dark: "#1F2937",
+                        light: "#F9FAFB"
+                    },
+                    fontFamily: {
+                        'sans': ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+                        'mono': ['Fira Code', 'monospace']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+    <style>
+        html {
+            scroll-behavior: smooth;
+        }
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        .skill-bar {
+            transition: width 1.5s ease-in-out;
+        }
+        .project-card {
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50">
+    <!-- Navigation -->
+    <header class="sticky top-0 z-50 bg-white/90 backdrop-blur-sm shadow-sm">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex justify-between items-center">
+                <div class="flex items-center space-x-2">
+                    <div class="w-8 h-8 rounded-full gradient-bg"></div>
+                    <span class="text-xl font-bold text-gray-900">aldi hosting</span>
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#home" class="text-gray-600 hover:text-primary font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-600 hover:text-primary font-medium transition-colors">About</a>
+                    <a href="#skills" class="text-gray-600 hover:text-primary font-medium transition-colors">Skills</a>
+                    <a href="#projects" class="text-gray-600 hover:text-primary font-medium transition-colors">Projects</a>
+                    <a href="#experience" class="text-gray-600 hover:text-primary font-medium transition-colors">Experience</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary font-medium transition-colors">Contact</a>
+                </div>
+                <button class="md:hidden text-gray-600">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="gradient-bg text-white">
+        <div class="container mx-auto px-4 py-20 md:py-32">
+            <div class="max-w-4xl mx-auto text-center">
+                <div class="w-32 h-32 rounded-full border-4 border-white/30 mx-auto mb-8 overflow-hidden">
+                    <img 
+                        src="https://picsum.photos/128?random=1" 
+                        alt="John Doe profile picture" 
+                        class="w-full h-full object-cover"
+                        loading="lazy"
+                    >
+                </div>
+                <h1 class="text-4xl md:text-6xl font-bold mb-6">aldi hosting</h1>
+                <p class="text-xl md:text-2xl mb-8 opacity-90">Full Stack Developer & UI/UX Designer</p>
+                <p class="text-lg md:text-xl mb-10 max-w-2xl mx-auto opacity-80">
+                    Creating beautiful, functional web applications with modern technologies. 
+                    Passionate about clean code and user-centered design.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <button class="bg-white text-primary font-semibold py-3 px-8 rounded-lg hover:bg-gray-100 transition-colors">
+                        View Projects
+                    </button>
+                    <button class="bg-primary/20 text-white font-semibold py-3 px-8 rounded-lg border border-white/30 hover:bg-primary/30 transition-colors">
+                        Download Resume
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">About Me</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <img 
+                            src="https://picsum.photos/500/400?random=2" 
+                            alt="John Doe working at desk" 
+                            class="rounded-xl shadow-lg"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div>
+                        <h3 class="text-2xl font-bold mb-6 text-gray-900">Hello, I'm aldi</h3>
+                        <p class="text-gray-600 mb-6">
+                            With over 5 years of experience in web development, I specialize in creating 
+                            responsive, accessible, and performant web applications. My expertise spans 
+                            across frontend and backend technologies, with a strong focus on user experience.
+                        </p>
+                        <p class="text-gray-600 mb-8">
+                            I believe in writing clean, maintainable code and following best practices. 
+                            Currently, I'm exploring the latest trends in web technologies and contributing 
+                            to open-source projects.
+                        </p>
+                        <div class="grid grid-cols-2 gap-6">
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mr-4">
+                                    <i class="fas fa-map-marker-alt text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Location</p>
+                                    <p class="text-gray-600">San Francisco, CA</p>
+                                </div>
+                            </div>
+                            <div class="flex items-center">
+                                <div class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center mr-4">
+                                    <i class="fas fa-envelope text-accent text-xl"></i>
+                                </div>
+                                <div>
+                                    <p class="font-semibold text-gray-900">Email</p>
+                                    <p class="text-gray-600">john@example.com</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">Skills & Expertise</h2>
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <!-- Frontend Skills -->
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <div class="w-16 h-16 rounded-full bg-blue-100 flex items-center justify-center mb-6">
+                            <i class="fas fa-code text-primary text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-6 text-gray-900">Frontend Development</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">React</span>
+                                    <span class="text-primary font-semibold">95%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Vue.js</span>
+                                    <span class="text-primary font-semibold">90%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">TypeScript</span>
+                                    <span class="text-primary font-semibold">85%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend Skills -->
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mb-6">
+                            <i class="fas fa-server text-accent text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-6 text-gray-900">Backend Development</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Node.js</span>
+                                    <span class="text-primary font-semibold">92%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 92%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Python</span>
+                                    <span class="text-primary font-semibold">88%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 88%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Database Design</span>
+                                    <span class="text-primary font-semibold">90%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Design Skills -->
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <div class="w-16 h-16 rounded-full bg-purple-100 flex items-center justify-center mb-6">
+                            <i class="fas fa-palette text-purple-600 text-2xl"></i>
+                        </div>
+                        <h3 class="text-xl font-bold mb-6 text-gray-900">UI/UX Design</h3>
+                        <div class="space-y-6">
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Figma</span>
+                                    <span class="text-primary font-semibold">94%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 94%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Adobe XD</span>
+                                    <span class="text-primary font-semibold">87%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 87%"></div>
+                                </div>
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-2">
+                                    <span class="font-medium">Prototyping</span>
+                                    <span class="text-primary font-semibold">91%</span>
+                                </div>
+                                <div class="h-2 bg-gray-200 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary skill-bar" style="width: 91%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">Featured Projects</h2>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+                <!-- Project 1 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100">
+                    <div class="h-48 overflow-hidden">
+                        <img 
+                            src="https://picsum.photos/600/400?random=3" 
+                            alt="E-commerce Platform Dashboard" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-primary/10 text-primary text-sm font-medium rounded-full">Full Stack</span>
+                            <span class="text-gray-500 text-sm">2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">E-commerce Platform</h3>
+                        <p class="text-gray-600 mb-6">
+                            A modern e-commerce platform with real-time inventory management, 
+                            payment processing, and customer analytics dashboard.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">React</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Node.js</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">MongoDB</span>
+                        </div>
+                        <button class="w-full py-3 bg-primary text-white font-medium rounded-lg hover:bg-secondary transition-colors">
+                            View Project Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100">
+                    <div class="h-48 overflow-hidden">
+                        <img 
+                            src="https://picsum.photos/600/400?random=4" 
+                            alt="Health & Fitness Mobile App" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-green-100 text-green-700 text-sm font-medium rounded-full">Mobile App</span>
+                            <span class="text-gray-500 text-sm">2023</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">Health & Fitness App</h3>
+                        <p class="text-gray-600 mb-6">
+                            Cross-platform mobile application for workout tracking, nutrition planning, 
+                            and progress monitoring with social features.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">React Native</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Firebase</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Redux</span>
+                        </div>
+                        <button class="w-full py-3 bg-primary text-white font-medium rounded-lg hover:bg-secondary transition-colors">
+                            View Project Details
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card bg-white rounded-xl overflow-hidden shadow-lg border border-gray-100">
+                    <div class="h-48 overflow-hidden">
+                        <img 
+                            src="https://picsum.photos/600/400?random=5" 
+                            alt="Analytics Dashboard Interface" 
+                            class="w-full h-full object-cover hover:scale-105 transition-transform duration-300"
+                            loading="lazy"
+                        >
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center justify-between mb-4">
+                            <span class="px-3 py-1 bg-purple-100 text-purple-700 text-sm font-medium rounded-full">Dashboard</span>
+                            <span class="text-gray-500 text-sm">2022</span>
+                        </div>
+                        <h3 class="text-xl font-bold mb-3 text-gray-900">Analytics Dashboard</h3>
+                        <p class="text-gray-600 mb-6">
+                            Real-time data visualization dashboard with interactive charts, 
+                            custom reporting, and team collaboration features.
+                        </p>
+                        <div class="flex flex-wrap gap-2 mb-6">
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Vue.js</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">D3.js</span>
+                            <span class="px-3 py-1 bg-gray-100 text-gray-700 text-sm rounded-full">Express</span>
+                        </div>
+                        <button class="w-full py-3 bg-primary text-white font-medium rounded-lg hover:bg-secondary transition-colors">
+                            View Project Details
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-gray-900">Work Experience</h2>
+            <div class="max-w-4xl mx-auto">
+                <!-- Experience 1 -->
+                <div class="relative pl-8 pb-12 last:pb-0">
+                    <div class="absolute left-0 top-0 w-4 h-4 bg-primary rounded-full"></div>
+                    <div class="absolute left-2 top-4 w-0.5 h-full bg-gray-300"></div>
+                    <div class="bg-white rounded-xl p-8 shadow-lg mb-8">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-4">
+                            <h3 class="text-xl font-bold text-gray-900">Senior Full Stack Developer</h3>
+                            <span class="text-primary font-semibold">2021 - Present</span>
+                        </div>
+                        <p class="text-gray-700 font-medium mb-4">Tech Solutions Inc.</p>
+                        <p class="text-gray-600 mb-6">
+                            Lead development of multiple web applications, mentored junior developers, 
+                            and implemented best practices across the engineering team.
+                        </p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Led a team of 5 developers in building scalable web applications</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Improved application performance by 40% through optimization</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Implemented CI/CD pipelines reducing deployment time by 60%</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 2 -->
+                <div class="relative pl-8 pb-12 last:pb-0">
+                    <div class="absolute left-0 top-0 w-4 h-4 bg-primary rounded-full"></div>
+                    <div class="absolute left-2 top-4 w-0.5 h-full bg-gray-300"></div>
+                    <div class="bg-white rounded-xl p-8 shadow-lg mb-8">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-4">
+                            <h3 class="text-xl font-bold text-gray-900">Frontend Developer</h3>
+                            <span class="text-primary font-semibold">2019 - 2021</span>
+                        </div>
+                        <p class="text-gray-700 font-medium mb-4">Digital Creative Agency</p>
+                        <p class="text-gray-600 mb-6">
+                            Developed responsive web applications and collaborated with design teams 
+                            to implement pixel-perfect user interfaces.
+                        </p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Built 15+ client websites with modern frontend frameworks</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Implemented responsive designs for mobile and desktop</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Reduced page load times by 50% through optimization</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Experience 3 -->
+                <div class="relative pl-8">
+                    <div class="absolute left-0 top-0 w-4 h-4 bg-primary rounded-full"></div>
+                    <div class="bg-white rounded-xl p-8 shadow-lg">
+                        <div class="flex flex-col md:flex-row md:items-center justify-between mb-4">
+                            <h3 class="text-xl font-bold text-gray-900">Web Developer</h3>
+                            <span class="text-primary font-semibold">2017 - 2019</span>
+                        </div>
+                        <p class="text-gray-700 font-medium mb-4">Startup Ventures</p>
+                        <p class="text-gray-600 mb-6">
+                            Developed and maintained multiple web applications, working closely with 
+                            product teams to deliver features on schedule.
+                        </p>
+                        <ul class="space-y-2 text-gray-600">
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Built RESTful APIs and integrated third-party services</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Implemented automated testing reducing bugs by 30%</span>
+                            </li>
+                            <li class="flex items-start">
+                                <i class="fas fa-check text-accent mt-1 mr-3"></i>
+                                <span>Collaborated with cross-functional teams on product development</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-6xl mx-auto">
+                <div class="grid lg:grid-cols-2 gap-12">
+                    <!-- Contact Info -->
+                    <div>
+                        <h2 class="text-3xl md:text-4xl font-bold mb-8 text-gray-900">Get In Touch</h2>
+                        <p class="text-gray-600 mb-10">
+                            I'm always open to discussing new opportunities, interesting projects, 
+                            or potential collaborations. Feel free to reach out!
+                        </p>
+                        
+                        <div class="space-y-8">
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center mr-6">
+                                    <i class="fas fa-envelope text-primary text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-semibold mb-2 text-gray-900">Email</h3>
+                                    <p class="text-gray-600">aldiofficial49@gmail.com</p>
+                                    <p class="text-gray-500 text-sm">Typically responds within 24 hours</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-accent/10 flex items-center justify-center mr-6">
+                                    <i class="fas fa-phone text-accent text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-semibold mb-2 text-gray-900">Phone</h3>
+                                    <p class="text-gray-600">+62 823-2819-0801</p>
+                                    <p class="text-gray-500 text-sm">Available Mon-Fri, 9AM-6PM PST</p>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-start">
+                                <div class="w-12 h-12 rounded-full bg-purple-100 flex items-center justify-center mr-6">
+                                    <i class="fab fa-linkedin-in text-purple-600 text-xl"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-lg font-semibold mb-2 text-gray-900">LinkedIn</h3>
+                                    <p class="text-gray-600">linkedin.com/in/aldihosting</p>
+                                    <p class="text-gray-500 text-sm">Connect for professional inquiries</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-12">
+                            <h3 class="text-xl font-bold mb-6 text-gray-900">Let's Connect</h3>
+                            <div class="flex space-x-4">
+                                <a href="#" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center hover:bg-primary hover:text-white transition-colors">
+                                    <i class="fab fa-github text-xl"></i>
+                                </a>
+                                <a href="#" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center hover:bg-blue-600 hover:text-white transition-colors">
+                                    <i class="fab fa-twitter text-xl"></i>
+                                </a>
+                                <a href="#" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center hover:bg-blue-800 hover:text-white transition-colors">
+                                    <i class="fab fa-linkedin-in text-xl"></i>
+                                </a>
+                                <a href="#" class="w-12 h-12 rounded-full bg-gray-100 flex items-center justify-center hover:bg-red-600 hover:text-white transition-colors">
+                                    <i class="fab fa-dribbble text-xl"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Contact Form -->
+                    <div class="bg-gray-50 rounded-2xl p-8 shadow-lg">
+                        <h3 class="text-2xl font-bold mb-8 text-gray-900">Send a Message</h3>
+                        <form id="contactForm" class="space-y-6">
+                            <div>
+                                <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input 
+                                    type="text" 
+                                    id="name" 
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                    placeholder="Enter your name"
+                                    required
+                                >
+                            </div>
+                            
+                            <div>
+                                <label for="email" class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                                <input 
+                                    type="email" 
+                                    id="email" 
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                    placeholder="Enter your email"
+                                    required
+                                >
+                            </div>
+                            
+                            <div>
+                                <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Subject</label>
+                                <input 
+                                    type="text" 
+                                    id="subject" 
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors"
+                                    placeholder="What is this regarding?"
+                                    required
+                                >
+                            </div>
+                            
+                            <div>
+                                <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                                <textarea 
+                                    id="message" 
+                                    rows="6"
+                                    class="w-full px-4 py-3 rounded-lg border border-gray-300 focus:border-primary focus:ring-2 focus:ring-primary/20 outline-none transition-colors resize-none"
+                                    placeholder="Your message..."
+                                    required
+                                ></textarea>
+                            </div>
+                            
+                            <button 
+                                type="submit"
+                                class="w-full py-4 bg-primary text-white font-semibold rounded-lg hover:bg-secondary transition-colors flex items-center justify-center"
+                            >
+                                <span>Send Message</span>
+                                <i class="fas fa-paper-plane ml-3"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-4 py-12">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="mb-8 md:mb-0">
+                    <div class="flex items-center space-x-2 mb-4">
+                        <div class="w-8 h-8 rounded-full gradient-bg"></div>
+                        <span class="text-xl font-bold">John Doe</span>
+                    </div>
+                    <p class="text-gray-400 max-w-md">
+                        Creating exceptional digital experiences through clean code 
+                        and thoughtful design.
+                    </p>
+                </div>
+                
+                <div class="flex space-x-6">
+                    <a href="#" class="text-gray-400 hover:text-white transition-colors">Home</a>
+                    <a href="#about" class="text-gray-400 hover:text-white transition-colors">About</a>
+                    <a href="#projects" class="text-gray-400 hover:text-white transition-colors">Projects</a>
+                    <a href="#contact" class="text-gray-400 hover:text-white transition-colors">Contact</a>
+                </div>
+            </div>
+            
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center text-gray-400">
+                <p>&copy; 2024 aldi hosting. All rights reserved.</p>
+                <p class="text-sm mt-2">Built with passion and attention to detail</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Define data at the beginning
+        const projects = [
+            {
+                "id": 1,
+                "title": "E-commerce Platform",
+                "description": "A modern e-commerce platform with real-time inventory management, payment processing, and customer analytics dashboard.",
+                "category": "Full Stack",
+                "year": "2023",
+                "technologies": ["React", "Node.js", "MongoDB"],
+                "image": "https://picsum.photos/600/400?random=3"
+            },
+            {
+                "id": 2,
+                "title": "Health & Fitness App",
+                "description": "Cross-platform mobile application for workout tracking, nutrition planning, and progress monitoring with social features.",
+                "category": "Mobile App",
+                "year": "2023",
+                "technologies": ["React Native", "Firebase", "Redux"],
+                "image": "https://picsum.photos/600/400?random=4"
+            },
+            {
+                "id": 3,
+                "title": "Analytics Dashboard",
+                "description": "Real-time data visualization dashboard with interactive charts, custom reporting, and team collaboration features.",
+                "category": "Dashboard",
+                "year": "2022",
+                "technologies": ["Vue.js", "D3.js", "Express"],
+                "image": "https://picsum.photos/600/400?random=5"
+            }
+        ];
+
+        const skills = [
+            {
+                "category": "Frontend Development",
+                "skills": [
+                    { "name": "React", "level": 95 },
+                    { "name": "Vue.js", "level": 90 },
+                    { "name": "TypeScript", "level": 85 }
+                ]
+            },
+            {
+                "category": "Backend Development",
+                "skills": [
+                    { "name": "Node.js", "level": 92 },
+                    { "name": "Python", "level": 88 },
+                    { "name": "Database Design", "level": 90 }
+                ]
+            },
+            {
+                "category": "UI/UX Design",
+                "skills": [
+                    { "name": "Figma", "level": 94 },
+                    { "name": "Adobe XD", "level": 87 },
+                    { "name": "Prototyping", "level": 91 }
+                ]
+            }
+        ];
+
+        const experiences = [
+            {
+                "title": "Senior Full Stack Developer",
+                "company": "Tech Solutions Inc.",
+                "period": "2021 - Present",
+                "description": "Lead development of multiple web applications, mentored junior developers, and implemented best practices across the engineering team.",
+                "achievements": [
+                    "Led a team of 5 developers in building scalable web applications",
+                    "Improved application performance by 40% through optimization",
+                    "Implemented CI/CD pipelines reducing deployment time by 60%"
+                ]
+            },
+            {
+                "title": "Frontend Developer",
+                "company": "Digital Creative Agency",
+                "period": "2019 - 2021",
+                "description": "Developed responsive web applications and collaborated with design teams to implement pixel-perfect user interfaces.",
+                "achievements": [
+                    "Built 15+ client websites with modern frontend frameworks",
+                    "Implemented responsive designs for mobile and desktop",
+                    "Reduced page load times by 50% through optimization"
+                ]
+            },
+            {
+                "title": "Web Developer",
+                "company": "Startup Ventures",
+                "period": "2017 - 2019",
+                "description": "Developed and maintained multiple web applications, working closely with product teams to deliver features on schedule.",
+                "achievements": [
+                    "Built RESTful APIs and integrated third-party services",
+                    "Implemented automated testing reducing bugs by 30%",
+                    "Collaborated with cross-functional teams on product development"
+                ]
+            }
+        ];
+
+        // Navigation functionality
+        document.addEventListener('DOMContentLoaded', function() {
+            // Smooth scroll for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href');
+                    if (targetId === '#') return;
+                    
+                    const targetElement = document.querySelector(targetId);
+                    if (targetElement) {
+                        targetElement.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                });
+            });
+
+            // Contact form submission
+            const contactForm = document.getElementById('contactForm');
+            if (contactForm) {
+                contactForm.addEventListener('submit', function(e) {
+                    e.preventDefault();
+                    
+                    // Get form data
+                    const formData = {
+                        name: document.getElementById('name').value,
+                        email: document.getElementById('email').value,
+                        subject: document.getElementById('subject').value,
+                        message: document.getElementById('message').value
+                    };
+                    
+                    // In a real application, you would send this data to a server
+                    console.log('Form submitted:', formData);
+                    
+                    // Show success message
+                    alert('Thank you for your message! I will get back to you soon.');
+                    contactForm.reset();
+                });
+            }
+
+            // Animate skill bars on scroll
+            const observerOptions = {
+                threshold: 0.5
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const skillBars = entry.target.querySelectorAll('.skill-bar');
+                        skillBars.forEach(bar => {
+                            const width = bar.style.width;
+                            bar.style.width = '0%';
+                            setTimeout(() => {
+                                bar.style.width = width;
+                            }, 300);
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            const skillsSection = document.getElementById('skills');
+            if (skillsSection) {
+                observer.observe(skillsSection);
+            }
+
+            // Mobile menu toggle
+            const mobileMenuButton = document.querySelector('button.md\\:hidden');
+            if (mobileMenuButton) {
+                mobileMenuButton.addEventListener('click', function() {
+                    const nav = document.querySelector('nav .hidden.md\\:flex');
+                    if (nav) {
+                        nav.classList.toggle('hidden');
+                        nav.classList.toggle('flex');
+                        nav.classList.toggle('flex-col');
+                        nav.classList.toggle('absolute');
+                        nav.classList.toggle('top-16');
+                        nav.classList.toggle('left-0');
+                        nav.classList.toggle('right-0');
+                        nav.classList.toggle('bg-white');
+                        nav.classList.toggle('p-4');
+                        nav.classList.toggle('shadow-lg');
+                    }
+                });
+            }
+
+            // Project card interactions
+            document.querySelectorAll('.project-card button').forEach(button => {
+                button.addEventListener('click', function() {
+                    const projectTitle = this.closest('.project-card').querySelector('h3').textContent;
+                    alert(`Viewing details for: ${projectTitle}`);
+                });
+            });
+
+            // Download resume button
+            const downloadResumeButton = document.querySelector('button:contains("Download Resume")');
+            if (downloadResumeButton) {
+                downloadResumeButton.addEventListener('click', function() {
+                    alert('Resume download would start here in a real implementation.');
+                });
+            }
+        });
+
+        // View project details button
+        document.querySelectorAll('.project-card button').forEach(button => {
+            button.addEventListener('click', function() {
+                const projectTitle = this.closest('.project-card').querySelector('h3').textContent;
+                alert(`Viewing details for: ${projectTitle}`);
+            });
+        });
+    </script>
+</body>
+</html>
